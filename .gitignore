@@ -1,0 +1,62 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Test Reports
+test-output/
+surefire-reports/
+failsafe-reports/
+allure-results/
+allure-report/
+extent-reports/
+
+# Screenshots
+screenshots/
+Screenshots/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Files
+.env
+*.env
+
+# Selenium Drivers (if stored locally)
+drivers/
+chromedriver*
+geckodriver*
+msedgedriver*
+
+# Temporary Files
+*.tmp
+*.temp
