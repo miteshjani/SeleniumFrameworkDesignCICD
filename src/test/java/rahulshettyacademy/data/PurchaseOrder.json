@@ -1,9 +1,22 @@
-[{
-		"email":"miteshjani90@ymail.com",
-		"password":"Test@123",
-		"product":"ZARA COAT 3"
-},{
-				"email":"janimitesh90@gmail.com",
-				"password":"Test@1234",
-				"product":"ADIDAS ORIGINAL"
-		}]
+[
+  {
+    "firstName": "Mitesh",
+    "lastName": "Jani",
+    "mobile": "9876543210",
+    "occupation": "Engineer",
+    "gender": "Male",
+    "registerEmail": "mitesh.registration.1@example.com",
+    "registerPassword": "Test@123",
+    "product": "ZARA COAT 3"
+  },
+  {
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "mobile": "9876543211",
+    "occupation": "Student",
+    "gender": "Female",
+    "registerEmail": "jane.registration.2@example.com",
+    "registerPassword": "Test@1234",
+    "product": "ADIDAS ORIGINAL"
+  }
+]

@@ -14,5 +14,11 @@
     <classes>
       <class name="rahulshettyacademy.tests.ErrorValidationsTest"/>
     </classes>
-  </test> 
+  </test>
+    <test thread-count="5" name="Registration Test">
+        <classes>
+
+            <class name="rahulshettyacademy.tests.RegistrationTest"/>
+        </classes>
+    </test>
 </suite> <!-- Suite -->

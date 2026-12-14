@@ -111,6 +111,24 @@
 </profile>
 
 <profile>
+<id>Registration</id>
+<build>
+      <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.5.2</version>
+        <configuration>
+        <suiteXmlFiles>
+        <suiteXmlFile>testSuites/registration.xml</suiteXmlFile>
+        </suiteXmlFiles>
+        </configuration>
+      </plugin>
+      </plugins>
+      </build>
+</profile>
+
+<profile>
 <id>ErrorValidation</id>
 <build>
   
